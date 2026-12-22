@@ -4,6 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/daily/',
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
@@ -21,22 +22,23 @@ export default defineConfig({
         background_color: '#f8f5ee',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/',
+        start_url: '/daily/',
+        scope: '/daily/',
         icons: [
           {
-            src: '/icon-192.png',
+            src: '/daily/icon-192.png',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'any maskable'
           },
           {
-            src: '/icon-512.png',
+            src: '/daily/icon-512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any maskable'
           },
           {
-            src: '/favicon.svg',
+            src: '/daily/favicon.svg',
             sizes: 'any',
             type: 'image/svg+xml',
             purpose: 'any'
