@@ -1,0 +1,422 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 134,
+   "firstBytes": 255698,
+   "samples": 36,
+   "shape": {
+    "heading": [
+     14,
+     6,
+     25,
+     4
+    ],
+    "media": null,
+    "action": [
+     36,
+     92,
+     11,
+     5
+    ],
+    "rhythm": [
+     26,
+     28
+    ],
+    "tones": [
+     26,
+     22,
+     23,
+     25,
+     26,
+     28,
+     24,
+     18,
+     18,
+     19,
+     22,
+     26,
+     30,
+     31,
+     31,
+     31,
+     31,
+     31,
+     31,
+     31,
+     29,
+     30,
+     31,
+     31
+    ],
+    "accent": null
+   },
+   "controls": 3,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "contrast": 8,
+    "image-text": 2
+   },
+   "inspectMs": 957,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    134
+   ],
+   "elapsedMs": 1138
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 1034,
+   "firstBytes": 310456,
+   "samples": 36,
+   "shape": {
+    "heading": [
+     20,
+     5,
+     76,
+     4
+    ],
+    "media": null,
+    "action": null,
+    "rhythm": [
+     44,
+     73
+    ]
+   },
+   "controls": 3,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "header:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "contrast": 8,
+    "image-text": 3
+   },
+   "inspectMs": 308,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    345,
+    689,
+    1034
+   ],
+   "elapsedMs": 595
+  },
+  {
+   "height": 768,
+   "width": 1024,
+   "reduced": false,
+   "scroll": 487,
+   "firstBytes": 310456,
+   "samples": 36,
+   "shape": {
+    "heading": [
+     9,
+     7,
+     36,
+     5
+    ],
+    "media": null,
+    "action": null,
+    "rhythm": [
+     33,
+     59
+    ]
+   },
+   "controls": 3,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "contrast": 8,
+    "image-text": 2
+   },
+   "inspectMs": 246,
+   "image": "1024x768.jpg",
+   "elapsedMs": 292
+  },
+  {
+   "height": 1024,
+   "width": 768,
+   "reduced": false,
+   "scroll": 499,
+   "firstBytes": 310456,
+   "samples": 36,
+   "shape": {
+    "heading": [
+     12,
+     5,
+     47,
+     4
+    ],
+    "media": null,
+    "action": null,
+    "rhythm": [
+     32,
+     44
+    ]
+   },
+   "controls": 3,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "contrast": 8,
+    "image-text": 2
+   },
+   "inspectMs": 266,
+   "image": "768x1024.jpg",
+   "elapsedMs": 334
+  },
+  {
+   "height": 720,
+   "width": 320,
+   "reduced": true,
+   "scroll": 1577,
+   "firstBytes": 310456,
+   "samples": 36,
+   "shape": {
+    "heading": [
+     24,
+     6,
+     71,
+     4
+    ],
+    "media": null,
+    "action": null,
+    "rhythm": [
+     55,
+     137
+    ]
+   },
+   "controls": 3,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(2) > article:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Computed colors give 3.07:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "header:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "#summary-title",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(2)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "contrast": 8,
+    "image-text": 3
+   },
+   "inspectMs": 246,
+   "image": "320x720.jpg",
+   "reflow": [
+    {
+     "standard": 16,
+     "root": 16,
+     "extra": 0
+    },
+    {
+     "standard": 20,
+     "root": 16,
+     "extra": 0
+    },
+    {
+     "standard": 32,
+     "root": 16,
+     "extra": 0
+    }
+   ],
+   "elapsedMs": 491
+  }
+ ],
+ "readyMs": 822,
+ "sampledMs": 3674,
+ "elapsedMs": 4427,
+ "page": "page.jpg",
+ "overview": "overview.jpg"
+}
